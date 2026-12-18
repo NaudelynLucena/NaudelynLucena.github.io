@@ -25,7 +25,7 @@ Gijón, Asturias</p>
 6. [Plan CAME](#plan-came)
 7. [Proyectos](#proyectos)
 8. [Formación y experiencia](#formación-y-experiencia)
-9. [Currículum y carta de presentación](#currículum-y-carta-de-presentación)
+9. [Currículum](#currículum)
 10. [Contacto](#contacto)
 
 ---
