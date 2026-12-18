@@ -146,7 +146,7 @@ Proyecto formativo de visión por computador para detectar el uso de EPI.
 
 **Idiomas:** español nativo · inglés intermedio (A2-B1)
 
-## Currículum y carta de presentación
+## Currículum
 
 - [Currículum vitae (PDF)](docs/CV_Naudelyn_Lucena.pdf)
 
@@ -156,4 +156,4 @@ Proyecto formativo de visión por computador para detectar el uso de EPI.
 - GitHub: [github.com/NaudelynLucena](https://github.com/NaudelynLucena)
 - Correo: [naulunau@gmail.com](mailto:naulunau@gmail.com)
 
-Gracias por visitar mi portafolio. Estoy abierta a nuevas oportunidades.
+Gracias por visitar mi portafolio.
