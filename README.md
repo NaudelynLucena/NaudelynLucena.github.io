@@ -149,7 +149,6 @@ Proyecto formativo de visión por computador para detectar el uso de EPI.
 ## Currículum y carta de presentación
 
 - [Currículum vitae (PDF)](docs/CV_Naudelyn_Lucena.pdf)
-- [Carta de presentación (PDF)](docs/Carta_Presentacion_Naudelyn_Lucena.pdf)
 
 ## Contacto
 
